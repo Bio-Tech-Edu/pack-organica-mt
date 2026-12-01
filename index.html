@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PACK Bônus Interativo de Química Orgânica (Funções, Propriedades e Aplicações) para o ENEM — Projeto Pré-Enem Digit@l MT (SEDUC-MT).">
+  <title>PACK Bônus | Química Orgânica: Funções, Propriedades e Aplicações — Pré-Enem Digit@l MT</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-grid">
+      <div class="brand-block">
+        <div class="brand-badges" aria-label="Identificação institucional">
+          <span class="badge badge-primary">SEDUC-MT</span>
+          <span class="badge badge-accent">Pré-Enem Digit@l MT</span>
+          <span class="badge badge-outline">PACK Bônus • Química</span>
+        </div>
+        <h1 class="site-title">Química Orgânica: Funções, Propriedades e Aplicações</h1>
+        <p class="site-subtitle">
+          Das biorrefinarias de Mato Grosso aos fármacos e cosméticos do seu cotidiano: domine a leitura de moléculas, gráficos e situações-problema do ENEM.
+        </p>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="btn-print" class="btn btn-secondary" aria-label="Imprimir ou exportar roteiro em PDF A4">
+          <span aria-hidden="true">🖨️</span> Exportar PDF (A4)
+        </button>
+        <div class="progress-card" aria-label="Progresso de estudo no PACK">
+          <div class="progress-header">
+            <span class="progress-label">Progresso do PACK</span>
+            <strong id="progress-percent" aria-live="polite">0%</strong>
+          </div>
+          <div class="progress-track" role="progressbar" id="progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Percentual de conclusão das etapas">
+            <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+          </div>
+          <small id="progress-detail" class="progress-detail">0 de 4 etapas exploradas • 0/8 questões</small>
+        </div>
+      </div>
+    </div>
+
+    <nav class="pack-nav" aria-label="Etapas do Roteiro PACK">
+      <div class="container">
+        <div class="tablist" role="tablist" aria-label="Seções do PACK">
+          <button type="button" class="tab-btn is-active" role="tab" id="tab-partiu" aria-selected="true" aria-controls="panel-partiu" data-tab="partiu" tabindex="0">
+            <span class="tab-step" aria-hidden="true">1</span>
+            <span>#partiu</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-bora" aria-selected="false" aria-controls="panel-bora" data-tab="bora" tabindex="-1">
+            <span class="tab-step" aria-hidden="true">2</span>
+            <span>Bora lá!</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-entendeu" aria-selected="false" aria-controls="panel-entendeu" data-tab="entendeu" tabindex="-1">
+            <span class="tab-step" aria-hidden="true">3</span>
+            <span>E aí, entendeu?</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-docente" aria-selected="false" aria-controls="panel-docente" data-tab="docente" tabindex="-1">
+            <span class="tab-step" aria-hidden="true">4</span>
+            <span>Encarte Docente</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal" class="container main-content" tabindex="-1">
+    <!-- =====================================================
+         ETAPA 1: #partiu
+         ===================================================== -->
+    <section id="panel-partiu" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-partiu">
+      <div class="section-banner banner-partiu">
+        <span class="pill">Etapa 1 • Contextualização &amp; Problematização</span>
+        <h2>#partiu investigar a Química Orgânica que move Mato Grosso e o seu dia a dia!</h2>
+        <p>
+          Já reparou que a mesma ciência que explica a produção de <strong>biodiesel de soja</strong>, <strong>etanol de milho</strong> e <strong>bioplásticos (PLA)</strong> nas biorrefinarias de Sorriso, Sinop, Lucas do Rio Verde e Nova Mutum também explica por que seu perfume cítrico some antes do almoço ou por que o sabonete íntimo usa ácido lático?
+        </p>
+      </div>
+
+      <article class="card regional-card">
+        <div class="regional-grid">
+          <div>
+            <h3>Mato Grosso na Transição Energética e Bioeconomia</h3>
+            <p>
+              Líder nacional na produção de soja e milho, Mato Grosso vem se consolidando como polo de <strong>biorrefinarias integradas</strong>. Nessas plantas industriais, a Química Orgânica transforma biomassa agrícola em moléculas de alto valor agregado:
+            </p>
+            <ul class="feature-list">
+              <li><strong>Óleo de soja (triglicerídeos / triésteres)</strong> &rarr; transesterificação &rarr; <strong>biodiesel (ésteres graxos)</strong> e <strong>glicerina (triálcool)</strong> para cosméticos e fármacos.</li>
+              <li><strong>Amido de milho (polissacarídeo)</strong> &rarr; hidrólise e fermentação &rarr; <strong>etanol (álcool)</strong> e <strong>ácido lático</strong> para biomateriais biodegradáveis (PLA).</li>
+              <li><strong>Resíduos lignocelulósicos</strong> &rarr; rotas químicas de transição energética para <strong>SAF (Combustível Sustentável de Aviação)</strong>.</li>
+            </ul>
+          </div>
+          <figure class="svg-figure">
+            <svg viewBox="0 0 420 260" role="img" aria-labelledby="svg-mt-title svg-mt-desc" class="responsive-svg">
+              <title id="svg-mt-title">Fluxo químico simplificado da biorrefinaria em Mato Grosso</title>
+              <desc id="svg-mt-desc">Diagrama mostrando soja e milho sendo convertidos quimicamente em biodiesel (éster), glicerol (álcool), etanol (álcool) e PLA (poliéster biodegradável).</desc>
+              <rect x="0" y="0" width="420" height="260" rx="14" fill="#F4F8F6" stroke="#C5DDD3" stroke-width="1.5"/>
+              <text x="210" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#0B3D91">BIORREFINARIA MT • ROTAS ORGÂNICAS</text>
+
+              <!-- Soja -->
+              <rect x="18" y="48" width="115" height="72" rx="10" fill="#E6F4EE" stroke="#0E6B47" stroke-width="2"/>
+              <text x="75" y="74" text-anchor="middle" font-size="12" font-weight="700" fill="#0E6B47">Óleo de Soja</text>
+              <text x="75" y="92" text-anchor="middle" font-size="10.5" fill="#1F2937">Triglicerídeos</text>
+              <text x="75" y="107" text-anchor="middle" font-size="10" fill="#4B5563">(Função: Triéster)</text>
+
+              <!-- Seta 1 -->
+              <line x1="133" y1="84" x2="188" y2="84" stroke="#0E6B47" stroke-width="2.2"/>
+              <polygon points="188,79 198,84 188,89" fill="#0E6B47"/>
+              <text x="163" y="75" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0E6B47">+ Álcool / Cat.</text>
+
+              <!-- Biodiesel + Glicerol -->
+              <rect x="200" y="42" width="202" height="40" rx="8" fill="#0B3D91"/>
+              <text x="301" y="59" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">Biodiesel (Ésteres Graxos)</text>
+              <text x="301" y="74" text-anchor="middle" font-size="9.5" fill="#DBEAFE">Transesterificação • Energia Renovável</text>
+
+              <rect x="200" y="90" width="202" height="36" rx="8" fill="#FFFFFF" stroke="#0B3D91" stroke-width="1.5"/>
+              <text x="301" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#0B3D91">Glicerol / Glicerina (Triálcool)</text>
+              <text x="301" y="120" text-anchor="middle" font-size="9.5" fill="#4B5563">Coproduto para fármacos e cosméticos</text>
+
+              <!-- Milho -->
+              <rect x="18" y="152" width="115" height="72" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+              <text x="75" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#92400E">Milho (Amido)</text>
+              <text x="75" y="196" text-anchor="middle" font-size="10.5" fill="#1F2937">Glicose</text>
+              <text x="75" y="211" text-anchor="middle" font-size="10" fill="#4B5563">(Poli-hidroxialdeído)</text>
+
+              <!-- Seta 2 -->
+              <line x1="133" y1="188" x2="188" y2="188" stroke="#B45309" stroke-width="2.2"/>
+              <polygon points="188,183 198,188 188,193" fill="#B45309"/>
+              <text x="163" y="179" text-anchor="middle" font-size="9.5" font-weight="600" fill="#92400E">Fermentação</text>
+
+              <!-- Etanol + PLA -->
+              <rect x="200" y="146" width="202" height="38" rx="8" fill="#0E6B47"/>
+              <text x="301" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">Etanol (C₂H₅OH • Álcool)</text>
+              <text x="301" y="176" text-anchor="middle" font-size="9.5" fill="#D1FAE5">Biocombustível &amp; Solvente Verde</text>
+
+              <rect x="200" y="192" width="202" height="40" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+              <text x="301" y="209" text-anchor="middle" font-size="11" font-weight="700" fill="#92400E">Ácido Lático &rarr; Bioplástico PLA</text>
+              <text x="301" y="223" text-anchor="middle" font-size="9.5" fill="#4B5563">Poliéster biodegradável • Biomateriais</text>
+            </svg>
+            <figcaption>Figura 1: Integração entre cadeias produtivas de Mato Grosso e funções orgânicas cobradas no ENEM.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <section class="card" aria-labelledby="titulo-problematizacao">
+        <h3 id="titulo-problematizacao">Problematização Investigativa: antes da teoria, levante suas hipóteses!</h3>
+        <p class="lead-text">
+          Clique em cada situação do cotidiano abaixo para levantar hipóteses e descobrir qual grupo funcional e qual propriedade físico-química explicam o fenômeno.
+        </p>
+
+        <div class="accordion" id="accordion-problematizacao">
+          <!-- Item 1 -->
+          <div class="accordion-item">
+            <h4 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-1" id="acc-btn-1">
+                <span>1. Por que sabonetes íntimos contêm ácido lático para controlar o pH na saúde feminina?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div id="acc-panel-1" class="accordion-panel" role="region" aria-labelledby="acc-btn-1" hidden>
+              <p><strong>Pense primeiro:</strong> Sabonetes comuns em barra são alcalinos (pH entre 9 e 10). O que acontece se uma região naturalmente ácida perde sua acidez protetora?</p>
+              <p><strong>Explicação Química:</strong> A mucosa íntima feminina saudável apresenta pH ácido (entre <strong>3,8 e 4,5</strong>), mantido por bactérias benéficas (<em>Lactobacillus</em>) que fermentam glicogênio em <strong>ácido lático</strong> ($\text{CH}_3\text{-CH(OH)-COOH}$). Essa molécula possui função mista (<strong>ácido carboxílico + álcool</strong>). Por ser um ácido orgânico fraco, o ácido lático presente no sabonete íntimo atua como <strong>agente acidificante/tamponante</strong>, preservando a barreira ácida que inibe fungos (como <em>Candida</em>) e bactérias patogênicas — algo que sabonetes comuns alcalinos desequilibram.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <h4 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-2" id="acc-btn-2">
+                <span>2. Por que para lavar bem os cabelos precisamos de shampoo e depois de condicionador?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div id="acc-panel-2" class="accordion-panel" role="region" aria-labelledby="acc-btn-2" hidden>
+              <p><strong>Pense primeiro:</strong> Se o shampoo limpa a gordura, por que o cabelo fica áspero ou com frizz se usarmos apenas ele?</p>
+              <p><strong>Explicação Química:</strong> O <strong>shampoo</strong> contém <strong>tensoativos aniônicos</strong> (moléculas anfifílicas com longa cadeia carbônica apolar e cabeça com carga negativa, como sulfatos orgânicos). Eles englobam o sebo apolar formando <strong>micelas</strong> arrastadas pela água, mas deixam a queratina do fio com excesso de cargas negativas (gerando repulsão eletrostática e cutículas abertas). O <strong>condicionador</strong> entra com <strong>tensoativos catiônicos</strong> (sais de amônio quaternário, derivados nitrogenados com carga positiva) que neutralizam essas cargas negativas, selam as cutículas e depositam ésteres/álcoois graxos que dão maciez e brilho.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <h4 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-3" id="acc-btn-3">
+                <span>3. Por que um perfume cítrico evapora em poucas horas, enquanto um doce (baunilha) dura o dia todo?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div id="acc-panel-3" class="accordion-panel" role="region" aria-labelledby="acc-btn-3" hidden>
+              <p><strong>Pense primeiro:</strong> O que segura uma molécula de perfume na sua pele antes que ela passe para o estado gasoso?</p>
+              <p><strong>Explicação Química:</strong> Tudo depende das <strong>forças intermoleculares</strong> e da massa molar! Fragrâncias cítricas (limão, laranja) são ricas em <strong>limoneno</strong> ($\text{C}_{10}\text{H}_{16}$), um hidrocarboneto apolar que interage apenas por <strong>forças de dispersão de London (dipolo induzido)</strong>, muito fracas: ele tem alta pressão de vapor e evapora depressa (<em>nota de saída</em>). Já perfumes doces com <strong>vanilina</strong> ($\text{C}_8\text{H}_8\text{O}_3$) possuem grupos polares (<strong>fenol, aldeído e éter</strong>) capazes de formar <strong>ligações de hidrogênio</strong> e interações dipolo-dipolo intensas, reduzindo a volatilidade e fixando o aroma por horas (<em>nota de fundo</em>).</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="accordion-item">
+            <h4 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-4" id="acc-btn-4">
+                <span>4. Por que devemos reaplicar o protetor solar a cada 2 horas mesmo sem entrar na água?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div id="acc-panel-4" class="accordion-panel" role="region" aria-labelledby="acc-btn-4" hidden>
+              <p><strong>Pense primeiro:</strong> A radiação ultravioleta (UV) apenas "bate e volta" no protetor ou provoca transformações químicas nas moléculas orgânicas do filtro?</p>
+              <p><strong>Explicação Química:</strong> Protetores solares químicos utilizam compostos orgânicos com anéis aromáticos e <strong>ligações duplas conjugadas</strong> (como avobenzona — cetona/enol — e octinoxato — éster cinamato) que absorvem fótons de radiação UVA/UVB. Contudo, sob exposição solar contínua (especialmente no clima quente e de alto índice UV de Mato Grosso), parte dessas moléculas sofre <strong>fotoisomerização e fotodegradação</strong>, alterando sua estrutura e reduzindo sua absorbância no espectro UV. Somado ao suor e ao sebo, o filme protetor perde eficiência após ~2 horas, exigindo reaplicação.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="step-footer">
+        <button type="button" class="btn btn-primary" data-goto="bora">Avançar para Bora lá! &rarr;</button>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ETAPA 2: Bora lá!
+         ===================================================== -->
+    <section id="panel-bora" class="tab-panel" role="tabpanel" aria-labelledby="tab-bora" hidden>
+      <div class="section-banner banner-bora">
+        <span class="pill">Etapa 2 • Microlearning &amp; Mapa Estrutural</span>
+        <h2>Bora lá! Decifrando funções orgânicas, estruturas e propriedades para o ENEM</h2>
+        <p>
+          No ENEM, reconhecer o grupo funcional é só o primeiro passo: a prova exige relacionar a <strong>estrutura molecular</strong> às <strong>propriedades físico-químicas</strong> (polaridade, solubilidade, volatilidade, acidez/basicidade) e às <strong>aplicações tecnológicas e ambientais</strong>.
+        </p>
+      </div>
+
+      <!-- Carrossel de Microlearning -->
+      <section class="card" aria-labelledby="titulo-carrossel">
+        <div class="carousel-header">
+          <div>
+            <h3 id="titulo-carrossel">Trilha de Microlearning (4 Cards Essenciais)</h3>
+            <p class="muted">Navegue pelos cards para dominar os pilares de Química Orgânica mais cobrados pela TRI.</p>
+          </div>
+          <div class="carousel-controls" aria-label="Controles do carrossel">
+            <button type="button" id="carousel-prev" class="btn btn-icon" aria-label="Card anterior">&larr;</button>
+            <span id="carousel-counter" class="carousel-counter" aria-live="polite">1 / 4</span>
+            <button type="button" id="carousel-next" class="btn btn-icon" aria-label="Próximo card">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="microlearning-carousel">
+          <!-- Slide 1 -->
+          <div class="carousel-slide is-current" data-slide="0" role="group" aria-roledescription="slide" aria-label="Card 1 de 4: Carbono, Hibridização e Cadeias">
+            <span class="slide-tag">Card 1 • Fundamentos Estruturais (C7 – H24)</span>
+            <h4>Fórmula em Bastão: como ler qualquer molécula do ENEM em 10 segundos</h4>
+            <p>
+              O carbono é <strong>tetravalente</strong> (faz 4 ligações covalentes). Nas fórmulas em linha (bastão) usadas em provas do ENEM, cada vértice ou extremidade representa um átomo de carbono e os hidrogênios ligados a ele ficam implícitos até completar 4 ligações. Já heteroátomos (O, N, S, halogênios) e os hidrogênios ligados a eles aparecem sempre explícitos.
+            </p>
+            <div class="mini-grid">
+              <div class="mini-box">
+                <strong>Carbono Saturado ($sp^3$)</strong>
+                <p>Apenas ligações simples (&sigma;). Geometria tetraédrica (~109,5°). Exemplo: álcoois e alcanos.</p>
+              </div>
+              <div class="mini-box">
+                <strong>Carbono Insaturado ($sp^2$ / $sp$)</strong>
+                <p>Possui dupla ($sp^2$, trigonal plana) ou tripla ($sp$, linear). No anel benzênico, todos os 6 carbonos são $sp^2$ com ressonância &pi;.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="Card 2 de 4: Polaridade e Forças Intermoleculares" hidden>
+            <span class="slide-tag">Card 2 • Propriedades Físicas (C5 – H18)</span>
+            <h4>Por que a estrutura manda no ponto de ebulição e na solubilidade?</h4>
+            <p>
+              A regra de ouro da solubilidade ("semelhante interage com semelhante") e da volatilidade depende do equilíbrio entre a <strong>parte polar</strong> (grupos com O e N) e a <strong>parte apolar</strong> (cadeia carbônica hidrofóbica).
+            </p>
+            <ul class="feature-list">
+              <li><strong>Ligações de Hidrogênio (mais fortes):</strong> moléculas com <code>-OH</code> (ácidos carboxílicos, álcoois, fenóis) ou <code>-NH</code> (aminas 1ª/2ª, amidas). Elevam o ponto de ebulição e a solubilidade em água.</li>
+              <li><strong>Dipolo-dipolo (intermediárias):</strong> moléculas polares sem H ligado a F, O ou N — como aldeídos, cetonas, ésteres e éteres.</li>
+              <li><strong>Dispersão de London (mais fracas):</strong> predominam em hidrocarbonetos (como limoneno e alcanos) e em cadeias carbônicas muito longas (óleos vegetais). Quanto maior a cadeia carbônica, menor a solubilidade em água!</li>
+            </ul>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="Card 3 de 4: Acidez e Basicidade Orgânica" hidden>
+            <span class="slide-tag">Card 3 • Caráter Ácido-Base (C5 – H18)</span>
+            <h4>Quem doa próton ($H^+$) e quem recebe próton na Química Orgânica?</h4>
+            <p>
+              Essa propriedade é chave em questões sobre <strong>fármacos, absorção estomacal/intestinal, higiene pessoal e extração química</strong>:
+            </p>
+            <div class="mini-grid">
+              <div class="mini-box">
+                <strong>Caráter Ácido</strong>
+                <p><strong>Ácido carboxílico</strong> ($pK_a \approx 3\text{–}5$) &gt; <strong>Fenol</strong> ($pK_a \approx 10$) &gt;&gt; <strong>Álcool</strong> (praticamente neutro em água). A ressonância do ânion carboxilato estabiliza a saída do $H^+$.</p>
+              </div>
+              <div class="mini-box">
+                <strong>Caráter Básico</strong>
+                <p><strong>Aminas</strong> possuem um par de elétrons livres disponível no nitrogênio (bases orgânicas de Brønsted-Lowry). Em meio ácido, formam <strong>sais de amônio</strong> altamente solúveis em água! <strong>Amidas</strong> são praticamente neutras por ressonância com a carbonila.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-slide" data-slide="3" role="group" aria-roledescription="slide" aria-label="Card 4 de 4: Reações Estratégicas da Bioeconomia" hidden>
+            <span class="slide-tag">Card 4 • Processos &amp; Aplicações (C7 – H25)</span>
+            <h4>3 Reações Orgânicas que conectam Mato Grosso ao ENEM</h4>
+            <ul class="feature-list">
+              <li><strong>Transesterificação (Biodiesel de Soja):</strong> Triéster (óleo vegetal) + Álcool curto (metanol/etanol) em catalisador básico &rarr; Ésteres graxos (biodiesel) + Glicerol.</li>
+              <li><strong>Saponificação (Sabões):</strong> Triglicerídeo + Base forte aquosa ($\text{NaOH}/\text{KOH}$) &rarr; Sal de ácido carboxílico (sabão anfifílico) + Glicerol.</li>
+              <li><strong>Esterificação &amp; Polimerização (Aromatizantes e Bioplástico PLA):</strong> Ácido carboxílico + Álcool &rarr; Éster + Água. Quando a mesma molécula tem ambos os grupos (como o <strong>ácido lático</strong>), ela se condensa formando <strong>poliésteres biodegradáveis (PLA)</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Selecionar card de microlearning">
+          <button type="button" class="dot is-active" data-slide-to="0" aria-label="Ir para Card 1" aria-pressed="true"></button>
+          <button type="button" class="dot" data-slide-to="1" aria-label="Ir para Card 2" aria-pressed="false"></button>
+          <button type="button" class="dot" data-slide-to="2" aria-label="Ir para Card 3" aria-pressed="false"></button>
+          <button type="button" class="dot" data-slide-to="3" aria-label="Ir para Card 4" aria-pressed="false"></button>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           TELA DEDICADA: RECONHECIMENTO DE ESTRUTURAS & DIFERENCIAÇÃO DE FUNÇÕES (SVG INLINE)
+           ===================================================== -->
+      <section class="card spotlight-card" aria-labelledby="titulo-diferenciacao">
+        <div class="spotlight-header">
+          <span class="pill pill-green">Destaque Conceitual • Guia Visual Anti-Pegadinhas do ENEM</span>
+          <h3 id="titulo-diferenciacao">Reconhecimento de Estruturas Moleculares e Diferenciação de Funções Orgânicas</h3>
+          <p>
+            A maior causa de erro na habilidade <strong>C7 – H24</strong> é confundir grupos parecidos (como <em>Álcool vs. Fenol</em> ou <em>Amina vs. Amida</em>). Observe atentamente os <strong>átomos vizinhos</strong> nos 4 painéis vetoriais abaixo!
+          </p>
+        </div>
+
+        <div class="svg-grid-2">
+          <!-- Painel SVG 1: Álcool vs Fenol vs Enol -->
+          <figure class="svg-card">
+            <svg viewBox="0 0 420 220" role="img" aria-labelledby="svg-oh-title svg-oh-desc" class="responsive-svg">
+              <title id="svg-oh-title">Diferenciação entre Álcool, Fenol e Enol</title>
+              <desc id="svg-oh-desc">Diagrama comparando onde o grupo hidroxila OH está ligado: carbono saturado no álcool, anel aromático no fenol e carbono de ligação dupla no enol.</desc>
+              <rect x="0" y="0" width="420" height="220" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+              <rect x="0" y="0" width="420" height="34" rx="12" fill="#0B3D91"/>
+              <text x="210" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">1. Família da Hidroxila (-OH): Olhe o carbono vizinho!</text>
+
+              <!-- Álcool -->
+              <rect x="12" y="46" width="126" height="162" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+              <text x="75" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">ÁLCOOL</text>
+              <line x1="30" y1="115" x2="54" y2="100" stroke="#1F2937" stroke-width="2.2"/>
+              <line x1="54" y1="100" x2="78" y2="115" stroke="#1F2937" stroke-width="2.2"/>
+              <circle cx="78" cy="115" r="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+              <text x="78" y="119" text-anchor="middle" font-size="10" font-weight="700" fill="#1E3A8A">C</text>
+              <line x1="88" y1="115" x2="104" y2="115" stroke="#DC2626" stroke-width="2.2"/>
+              <text x="118" y="119" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">OH</text>
+              <text x="75" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">-OH em C saturado</text>
+              <text x="75" y="167" text-anchor="middle" font-size="9.5" fill="#374151">(apenas ligações simples)</text>
+              <text x="75" y="190" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0E6B47">Ex.: Etanol, Glicerol</text>
+
+              <!-- Fenol -->
+              <rect x="147" y="46" width="126" height="162" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+              <text x="210" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">FENOL</text>
+              <!-- Anel benzênico -->
+              <polygon points="186,92 204,102 204,124 186,134 168,124 168,102" fill="none" stroke="#1F2937" stroke-width="2.2"/>
+              <circle cx="186" cy="113" r="11" fill="none" stroke="#065F46" stroke-width="1.6"/>
+              <line x1="204" y1="102" x2="225" y2="96" stroke="#DC2626" stroke-width="2.2"/>
+              <text x="242" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">OH</text>
+              <text x="210" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">-OH direto no anel</text>
+              <text x="210" y="167" text-anchor="middle" font-size="9.5" fill="#374151">aromático (benzeno)</text>
+              <text x="210" y="190" text-anchor="middle" font-size="9.5" font-weight="600" fill="#065F46">Ex.: Paracetamol, Vanilina</text>
+
+              <!-- Enol -->
+              <rect x="282" y="46" width="126" height="162" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+              <text x="345" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#92400E">ENOL</text>
+              <text x="303" y="119" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2937">H₂C</text>
+              <line x1="316" y1="112" x2="338" y2="112" stroke="#B45309" stroke-width="2.2"/>
+              <line x1="316" y1="118" x2="338" y2="118" stroke="#B45309" stroke-width="2.2"/>
+              <text x="350" y="119" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2937">CH</text>
+              <line x1="360" y1="115" x2="376" y2="115" stroke="#DC2626" stroke-width="2.2"/>
+              <text x="390" y="119" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">OH</text>
+              <text x="345" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">-OH em C=C (dupla)</text>
+              <text x="345" y="167" text-anchor="middle" font-size="9.5" fill="#374151">não aromática (instável)</text>
+              <text x="345" y="190" text-anchor="middle" font-size="9.5" font-weight="600" fill="#92400E">Ex.: Tautomerismo UV</text>
+            </svg>
+            <figcaption>Regra prática: nunca chame um <strong>fenol</strong> de álcool! A aromaticidade dá caráter fracamente ácido ao fenol.</figcaption>
+          </figure>
+
+          <!-- Painel SVG 2: Aldeído vs Cetona -->
+          <figure class="svg-card">
+            <svg viewBox="0 0 420 220" role="img" aria-labelledby="svg-carb-title svg-carb-desc" class="responsive-svg">
+              <title id="svg-carb-title">Diferenciação entre Aldeído e Cetona</title>
+              <desc id="svg-carb-desc">Diagrama comparando a posição da carbonila C=O: na ponta da cadeia ligada a hidrogênio no aldeído, e entre dois carbonos na cetona.</desc>
+              <rect x="0" y="0" width="420" height="220" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+              <rect x="0" y="0" width="420" height="34" rx="12" fill="#0E6B47"/>
+              <text x="210" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">2. Família da Carbonila (C=O): Ponta ou Meio?</text>
+
+              <!-- Aldeído -->
+              <rect x="14" y="48" width="188" height="158" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+              <text x="108" y="68" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">ALDEÍDO (-CHO)</text>
+              <text x="58" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#374151">R</text>
+              <line x1="68" y1="124" x2="94" y2="124" stroke="#1F2937" stroke-width="2.2"/>
+              <text x="106" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">C</text>
+              <line x1="103" y1="112" x2="103" y2="92" stroke="#DC2626" stroke-width="2.2"/>
+              <line x1="109" y1="112" x2="109" y2="92" stroke="#DC2626" stroke-width="2.2"/>
+              <text x="106" y="87" text-anchor="middle" font-size="13" font-weight="700" fill="#DC2626">O</text>
+              <line x1="118" y1="124" x2="144" y2="124" stroke="#065F46" stroke-width="2.2"/>
+              <circle cx="155" cy="124" r="11" fill="#D1FAE5" stroke="#065F46" stroke-width="1.5"/>
+              <text x="155" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">H</text>
+              <text x="108" y="158" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">Carbonila na EXTREMIDADE</text>
+              <text x="108" y="173" text-anchor="middle" font-size="9.5" fill="#374151">(ligada a pelo menos um H)</text>
+              <text x="108" y="193" text-anchor="middle" font-size="9.5" font-weight="600" fill="#065F46">Ex.: Vanilina, Citral, Formol</text>
+
+              <!-- Cetona -->
+              <rect x="218" y="48" width="188" height="158" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+              <text x="312" y="68" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">CETONA (-CO-)</text>
+              <circle cx="262" cy="124" r="11" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+              <text x="262" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">C</text>
+              <line x1="273" y1="124" x2="299" y2="124" stroke="#1F2937" stroke-width="2.2"/>
+              <text x="312" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">C</text>
+              <line x1="309" y1="112" x2="309" y2="92" stroke="#DC2626" stroke-width="2.2"/>
+              <line x1="315" y1="112" x2="315" y2="92" stroke="#DC2626" stroke-width="2.2"/>
+              <text x="312" y="87" text-anchor="middle" font-size="13" font-weight="700" fill="#DC2626">O</text>
+              <line x1="324" y1="124" x2="350" y2="124" stroke="#1F2937" stroke-width="2.2"/>
+              <circle cx="362" cy="124" r="11" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
+              <text x="362" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">C</text>
+              <text x="312" y="158" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">Carbonila ENTRE CARBONOS</text>
+              <text x="312" y="173" text-anchor="middle" font-size="9.5" fill="#374151">(carbono secundário)</text>
+              <text x="312" y="193" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1E3A8A">Ex.: Cânfora, Acetona, Frutose</text>
+            </svg>
+            <figcaption>Dica ENEM: a oxidação de um álcool secundário (como o borneol) gera sempre uma <strong>cetona</strong> (cânfora).</figcaption>
+          </figure>
+
+          <!-- Painel SVG 3: Ácido Carboxílico vs Éster vs Éter -->
+          <figure class="svg-card">
+            <svg viewBox="0 0 420 220" role="img" aria-labelledby="svg-ac-title svg-ac-desc" class="responsive-svg">
+              <title id="svg-ac-title">Diferenciação entre Ácido Carboxílico, Éster e Éter</title>
+              <desc id="svg-ac-desc">Diagrama diferenciando carboxila (-COOH) do ácido carboxílico, grupo -COO-R do éster e oxigênio entre carbonos sem carbonila (-O-) do éter.</desc>
+              <rect x="0" y="0" width="420" height="220" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+              <rect x="0" y="0" width="420" height="34" rx="12" fill="#92400E"/>
+              <text x="210" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">3. Oxigenadas Clássicas: Ácido Carboxílico, Éster e Éter</text>
+
+              <!-- Ácido Carboxílico -->
+              <rect x="12" y="46" width="126" height="162" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+              <text x="75" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#991B1B">ÁC. CARBOXÍLICO</text>
+              <text x="32" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">R</text>
+              <line x1="40" y1="118" x2="60" y2="118" stroke="#1F2937" stroke-width="2"/>
+              <text x="70" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">C</text>
+              <line x1="67" y1="108" x2="67" y2="90" stroke="#DC2626" stroke-width="2"/>
+              <line x1="73" y1="108" x2="73" y2="90" stroke="#DC2626" stroke-width="2"/>
+              <text x="70" y="85" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">O</text>
+              <line x1="80" y1="118" x2="98" y2="118" stroke="#DC2626" stroke-width="2"/>
+              <text x="114" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">OH</text>
+              <text x="75" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">Carboxila (-COOH)</text>
+              <text x="75" y="167" text-anchor="middle" font-size="9.5" fill="#374151">C=O + OH no mesmo C</text>
+              <text x="75" y="190" text-anchor="middle" font-size="9.5" font-weight="600" fill="#991B1B">Ex.: Ácido Lático, Vinagre</text>
+
+              <!-- Éster -->
+              <rect x="147" y="46" width="126" height="162" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+              <text x="210" y="65" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">ÉSTER</text>
+              <text x="162" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">R</text>
+              <line x1="170" y1="118" x2="188" y2="118" stroke="#1F2937" stroke-width="2"/>
+              <text x="197" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">C</text>
+              <line x1="194" y1="108" x2="194" y2="90" stroke="#DC2626" stroke-width="2"/>
+              <line x1="200" y1="108" x2="200" y2="90" stroke="#DC2626" stroke-width="2"/>
+              <text x="197" y="85" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">O</text>
+              <line x1="207" y1="118" x2="222" y2="118" stroke="#DC2626" stroke-width="2"/>
+              <text x="232" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">O</text>
+              <line x1="241" y1="118" x2="254" y2="118" stroke="#1F2937" stroke-width="2"/>
+              <text x="262" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">R'</text>
+              <text x="210" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">-COO-R' (sem H no O)</text>
+              <text x="210" y="167" text-anchor="middle" font-size="9.5" fill="#374151">Derivado de ácido + álcool</text>
+              <text x="210" y="190" text-anchor="middle" font-size="9.5" font-weight="600" fill="#92400E">Ex.: Biodiesel, PLA, Óleos</text>
+
+              <!-- Éter -->
+              <rect x="282" y="46" width="126" height="162" rx="8" fill="#F3F4F6" stroke="#9CA3AF"/>
+              <text x="345" y="65" text-anchor="middle" font-size="11.5" font-weight="700" fill="#374151">ÉTER</text>
+              <text x="304" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">R</text>
+              <line x1="314" y1="118" x2="334" y2="118" stroke="#1F2937" stroke-width="2.2"/>
+              <circle cx="345" cy="118" r="11" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+              <text x="345" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">O</text>
+              <line x1="356" y1="118" x2="376" y2="118" stroke="#1F2937" stroke-width="2.2"/>
+              <text x="387" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">R'</text>
+              <text x="345" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">Heteroátomo (-O-)</text>
+              <text x="345" y="167" text-anchor="middle" font-size="9.5" fill="#374151">SEM carbonila vizinha!</text>
+              <text x="345" y="190" text-anchor="middle" font-size="9.5" font-weight="600" fill="#374151">Ex.: Vanilina (-OCH₃)</text>
+            </svg>
+            <figcaption>Cuidado clássico: um <strong>éster</strong> tem C=O ligado ao -O-R', nunca confunda com "cetona + éter"!</figcaption>
+          </figure>
+
+          <!-- Painel SVG 4: Amina vs Amida -->
+          <figure class="svg-card">
+            <svg viewBox="0 0 420 220" role="img" aria-labelledby="svg-nit-title svg-nit-desc" class="responsive-svg">
+              <title id="svg-nit-title">Diferenciação entre Amina e Amida</title>
+              <desc id="svg-nit-desc">Diagrama diferenciando amina (nitrogênio ligado a carbonos sem carbonila) de amida (nitrogênio ligado diretamente a uma carbonila C=O).</desc>
+              <rect x="0" y="0" width="420" height="220" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+              <rect x="0" y="0" width="420" height="34" rx="12" fill="#5B21B6"/>
+              <text x="210" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">4. Nitrogenadas nos Fármacos: Amina vs. Amida</text>
+
+              <!-- Amina -->
+              <rect x="14" y="48" width="188" height="158" rx="8" fill="#F5F3FF" stroke="#C4B5FD"/>
+              <text x="108" y="68" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5B21B6">AMINA (Base Orgânica)</text>
+              <text x="64" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2937">R</text>
+              <line x1="74" y1="120" x2="96" y2="120" stroke="#1F2937" stroke-width="2.2"/>
+              <circle cx="109" cy="120" r="12" fill="#EDE9FE" stroke="#5B21B6" stroke-width="1.8"/>
+              <text x="109" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5B21B6">N</text>
+              <circle cx="106" cy="102" r="2.2" fill="#5B21B6"/>
+              <circle cx="112" cy="102" r="2.2" fill="#5B21B6"/>
+              <line x1="121" y1="115" x2="142" y2="104" stroke="#1F2937" stroke-width="2"/>
+              <text x="155" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">H / R'</text>
+              <line x1="121" y1="125" x2="142" y2="136" stroke="#1F2937" stroke-width="2"/>
+              <text x="155" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">H / R''</text>
+              <text x="108" y="162" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">N sem carbonila direta</text>
+              <text x="108" y="177" text-anchor="middle" font-size="9.5" fill="#374151">Par livre disponível &rarr; BÁSICA</text>
+              <text x="108" y="195" text-anchor="middle" font-size="9.5" font-weight="600" fill="#5B21B6">Ex.: Adrenalina, Lidocaína</text>
+
+              <!-- Amida -->
+              <rect x="218" y="48" width="188" height="158" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+              <text x="312" y="68" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">AMIDA (N ligado a C=O)</text>
+              <text x="242" y="124" text-anchor="middle" font-size="11.5" font-weight="700" fill="#374151">R</text>
+              <line x1="251" y1="120" x2="273" y2="120" stroke="#1F2937" stroke-width="2.2"/>
+              <text x="284" y="124" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">C</text>
+              <line x1="281" y1="110" x2="281" y2="91" stroke="#DC2626" stroke-width="2.2"/>
+              <line x1="287" y1="110" x2="287" y2="91" stroke="#DC2626" stroke-width="2.2"/>
+              <text x="284" y="86" text-anchor="middle" font-size="12.5" font-weight="700" fill="#DC2626">O</text>
+              <line x1="295" y1="120" x2="318" y2="120" stroke="#5B21B6" stroke-width="2.5"/>
+              <circle cx="331" cy="120" r="12" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+              <text x="331" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">N</text>
+              <line x1="343" y1="120" x2="362" y2="120" stroke="#1F2937" stroke-width="2"/>
+              <text x="378" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#374151">HR'</text>
+              <text x="312" y="162" text-anchor="middle" font-size="10" font-weight="700" fill="#1F2937">Ligação direta O=C—N</text>
+              <text x="312" y="177" text-anchor="middle" font-size="9.5" fill="#374151">NÃO é "cetona + amina"!</text>
+              <text x="312" y="195" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1E3A8A">Ex.: Paracetamol, Proteínas</text>
+            </svg>
+            <figcaption>Atenção na questão <strong>QUI-S5-01</strong>: se o N estiver ligado diretamente ao carbono da carbonila (C=O), é <strong>amida</strong>!</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="step-footer split">
+        <button type="button" class="btn btn-secondary" data-goto="partiu">&larr; Voltar para #partiu</button>
+        <button type="button" class="btn btn-primary" data-goto="entendeu">Praticar em E aí, entendeu? &rarr;</button>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ETAPA 3: E aí, entendeu? (Banco de 8 Questões TRI)
+         ===================================================== -->
+    <section id="panel-entendeu" class="tab-panel" role="tabpanel" aria-labelledby="tab-entendeu" hidden>
+      <div class="section-banner banner-entendeu">
+        <span class="pill">Etapa 3 • Banco de Questões Comentado (TRI • INEP)</span>
+        <h2>E aí, entendeu? Hora de testar sua leitura científica no estilo ENEM!</h2>
+        <p>
+          Resolva as <strong>8 questões</strong> abaixo — começando pelo item oficial <strong>QUI-S5-01</strong> do Banco da 5ª Semana — com gráficos, estruturas vetoriais, feedback imediato por distrator e passo a passo completo de interpretação.
+        </p>
+      </div>
+
+      <div class="quiz-dashboard card" aria-label="Resumo e filtros do simulado">
+        <div class="quiz-stats">
+          <div class="stat-box">
+            <span class="stat-label">Respondidas</span>
+            <strong id="stat-answered">0 / 8</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Acertos</span>
+            <strong id="stat-correct">0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Aproveitamento</span>
+            <strong id="stat-accuracy">0%</strong>
+          </div>
+        </div>
+
+        <div class="quiz-filters" role="group" aria-label="Filtrar questões por nível de dificuldade TRI">
+          <span class="filter-label">Filtrar TRI:</span>
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Todas (8)</button>
+          <button type="button" class="filter-btn" data-filter="Fácil" aria-pressed="false">Fácil (3)</button>
+          <button type="button" class="filter-btn" data-filter="Médio" aria-pressed="false">Médio (3)</button>
+          <button type="button" class="filter-btn" data-filter="Difícil" aria-pressed="false">Difícil (2)</button>
+          <button type="button" id="btn-reset-quiz" class="btn btn-outline-sm">Reiniciar Simulado</button>
+        </div>
+      </div>
+
+      <div id="quiz-container" class="quiz-list" aria-live="polite">
+        <!-- Renderizado dinamicamente via js/app.js com SVGs inline e gabaritos/distratores completos -->
+      </div>
+
+      <div class="step-footer split">
+        <button type="button" class="btn btn-secondary" data-goto="bora">&larr; Revisar Bora lá!</button>
+        <button type="button" class="btn btn-primary" data-goto="docente">Ver Encarte Docente &rarr;</button>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ETAPA 4: Encarte Pedagógico Docente
+         ===================================================== -->
+    <section id="panel-docente" class="tab-panel" role="tabpanel" aria-labelledby="tab-docente" hidden>
+      <div class="section-banner banner-docente">
+        <span class="pill">Etapa 4 • Encarte Pedagógico Docente (SEDUC-MT)</span>
+        <h2>Orientações Metodológicas, Matriz TRI e Telemetria Educacional</h2>
+        <p>
+          Guia de mediação pedagógica desenvolvido para os professores da rede estadual de Mato Grosso no âmbito do <strong>Projeto Pré-Enem Digit@l MT</strong> (período Pós-ENEM 2026 &rarr; Preparação ENEM 2027).
+        </p>
+      </div>
+
+      <section class="card">
+        <h3>Ficha Técnica e Alinhamento à Matriz de Referência do ENEM</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Dimensão Pedagógica</th>
+                <th scope="col">Especificação Técnica (SEDUC-MT / INEP)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Projeto / Rede</strong></td>
+                <td>Projeto Pré-Enem Digit@l MT — Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)</td>
+              </tr>
+              <tr>
+                <td><strong>Área / Componente</strong></td>
+                <td>Ciências da Natureza e suas Tecnologias — Química</td>
+              </tr>
+              <tr>
+                <td><strong>Objeto de Conhecimento</strong></td>
+                <td>Compostos de Carbono: funções orgânicas oxigenadas e nitrogenadas, polaridade, forças intermoleculares, reações orgânicas, fármacos, biocombustíveis e biomateriais.</td>
+              </tr>
+              <tr>
+                <td><strong>Competências e Habilidades</strong></td>
+                <td>
+                  <strong>C5 – H18</strong> (relacionar propriedades físicas/químicas às finalidades);
+                  <strong>C7 – H24</strong> (códigos, nomenclatura e simbologia da Química);
+                  <strong>C7 – H25</strong> (caracterizar materiais, etapas e implicações de produção);
+                  <strong>C2 – H5 / H6</strong> (leitura de especificações, dados técnicos e sistemas tecnológicos — articulada em CN com <strong>C5 – H17</strong> e <strong>C2 – H7</strong> para gráficos e tabelas).
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Calibração TRI (8 itens)</strong></td>
+                <td>3 itens Fáceis (QUI-S5-01, QUI-S5-03, QUI-B-03) • 3 itens Médios (QUI-B-04, QUI-S5-06, QUI-B-06) • 2 itens Difíceis (QUI-B-07, QUI-B-08).</td>
+              </tr>
+              <tr>
+                <td><strong>Acessibilidade &amp; Privacidade</strong></td>
+                <td>HTML5 Semântico WCAG 2.1 AA, navegação por teclado, alto contraste, SVGs descritivos e telemetria xAPI anonimizada (conformidade integral com a LGPD — Lei nº 13.709/2018).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Sugestões de Mediação em Sala de Aula (Presencial, Híbrida ou Plurall)</h3>
+        <ol class="ordered-guide">
+          <li><strong>Ativação Inicial (10 min — <code>#partiu</code>):</strong> Projete o diagrama da Biorrefinaria de MT e peça que os estudantes levantem hipóteses sobre ao menos duas perguntas do acordeão antes de revelar as respostas científicas.</li>
+          <li><strong>Ancoragem Visual (15 min — <code>Bora lá!</code>):</strong> Utilize a tela dedicada de diferenciação de funções em SVG para trabalhar a <em>análise por contraste</em> (ex.: pedir que comparem o <code>-OH</code> do etanol e do paracetamol, ou o <code>N</code> da lidocaína na amida vs. amina terciária).</li>
+          <li><strong>Resolução Estratégica TRI (25 min — <code>E aí, entendeu?</code>):</strong> Oriente os estudantes a filtrarem primeiro o nível <strong>Fácil</strong> (consolidando coerência pedagógica na TRI, começando pela <strong>QUI-S5-01</strong>) e, em seguida, avançarem para os níveis Médio e Difícil, lendo obrigatoriamente o comentário dos distratores que erraram.</li>
+          <li><strong>Fechamento &amp; Exportação (5 min):</strong> Utilize o botão <strong>Exportar PDF (A4)</strong> para gerar apostilas impressas acessíveis para estudantes com restrição de conectividade nas DREs.</li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="titulo-xapi">
+        <div class="xapi-header">
+          <div>
+            <h3 id="titulo-xapi">Telemetria Pedagógica xAPI (Conformidade LGPD)</h3>
+            <p class="muted">
+              Os eventos de interação são despachados para <code>window.H5P.externalDispatcher</code> (quando incorporado em LMS/Plurall/Moodle) com fallback local seguro e anônimo em <code>window.PACK_XAPI_LOG</code>, sem coleta de CPF, nome ou e-mail.
+            </p>
+          </div>
+          <button type="button" id="btn-refresh-xapi" class="btn btn-outline-sm">Atualizar Log xAPI</button>
+        </div>
+        <pre id="xapi-log-viewer" class="code-box" aria-live="polite">Aguardando interações...</pre>
+      </section>
+
+      <div class="step-footer">
+        <button type="button" class="btn btn-secondary" data-goto="entendeu">&larr; Voltar para o Banco de Questões</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+   <footer role="contentinfo" style="border-top: 1px solid #e2e8f0; padding: 2rem 1.5rem; font-family: system-ui, -apple-system, sans-serif; color: #334155; font-size: 0.9rem; line-height: 1.5;">
+   <div style="max-width: 1200px; margin: 0 auto;">
+     
+     <!-- Linha Superior: Logos centralizadas em uma única coluna -->
+     <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1.5rem; margin-bottom: 1.75rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e2e8f0;">
+       <img src="assets/biotech_edudesign.png" alt="Bio+Tech EduDesign" style="max-height: 48px; width: auto;" />
+       <img src="assets/pre_enem.png" alt="Pré-Enem Digit@l MT" style="max-height: 48px; width: auto;" />
+       <img src="assets/gov_mato_grosso.png" alt="Governo do Estado de Mato Grosso" style="max-height: 48px; width: auto;" />
+     </div>
+
+     <!-- Linha Inferior: 2 Blocos (Esquerda e Direita) -->
+     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 1.5rem;">
+       
+       <!-- Bloco Esquerda: Créditos e Links -->
+       <div style="text-align: left; flex: 1 1 300px;">   
+        <div class="footer-links">
+         <p>
+          <strong>PACK Interativo — Projeto Pré-Enem Digit@l MT (SEDUC-MT)</strong> • Preparação para ENEM 2027
+         </p>
+          <p>
+          Acesso interativo: <a href="https://biotech.pro.br/pack-organica-mt/" target="_blank" rel="noopener">https://biotech.pro.br/pack-organica-mt/</a></p>
+          <p>
+          Repositório: <a href="https://github.com/Bio-Tech-Edu/pack-organica-mt" target="_blank" rel="noopener">github.com/Bio-Tech-Edu/pack-organica-mt</a>
+         </p>
+        </div>
+      </div>
+
+            <!-- Bloco Direita: Licenciamento e Privacidade -->
+      <div style="text-align: right; flex: 1 1 300px;">       
+
+       <p class="footer-meta">
+        Código sob licença <strong>MIT</strong> • Conteúdo pedagógico e infográficos sob licença <strong>CC BY-SA 4.0</strong>.
+       </p>
+
+       <p style="margin: 0;">
+          Conformidade <strong>WCAG AA</strong> e <strong>LGPD</strong> (zero cookies/PII).
+       </p>
+      </div> 
+    </div>
+  </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+
